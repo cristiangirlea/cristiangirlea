@@ -1,8 +1,8 @@
 {
   "owner": "cristiangirlea",
-  "checked_at": "2026-11-28 12:00 UTC",
-  "period_start": "2025-11-29",
-  "period_end": "2026-11-28",
+  "checked_at": "2026-11-29 12:12 UTC",
+  "period_start": "2025-11-30",
+  "period_end": "2026-11-29",
   "repository_scope": "Public, owned, non-fork, non-archived repositories",
   "repositories": 41,
   "stars": 4,
@@ -57,7 +57,7 @@
     },
     {
       "name": "Rust",
-      "bytes": 3102716,
+      "bytes": 3178190,
       "color": "#dea584"
     },
     {
@@ -67,7 +67,7 @@
     },
     {
       "name": "Python",
-      "bytes": 1303651,
+      "bytes": 1312323,
       "color": "#3572A5"
     },
     {
@@ -77,7 +77,7 @@
     },
     {
       "name": "Shell",
-      "bytes": 650077,
+      "bytes": 655223,
       "color": "#89e051"
     },
     {
@@ -87,7 +87,7 @@
     },
     {
       "name": "PowerShell",
-      "bytes": 142778,
+      "bytes": 146749,
       "color": "#012456"
     },
     {
@@ -146,13 +146,18 @@
       "color": "#DA3434"
     },
     {
+      "name": "Objective-C",
+      "bytes": 3373,
+      "color": "#438eff"
+    },
+    {
       "name": "C",
       "bytes": 1918,
       "color": "#555555"
     }
   ],
-  "calendar_contributions": 12371,
-  "public_commits": 4796,
+  "calendar_contributions": 12424,
+  "public_commits": 4816,
   "active_days": 85,
   "streaks": {
     "current": 6,
