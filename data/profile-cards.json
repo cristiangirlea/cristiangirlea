@@ -1,8 +1,8 @@
 {
   "owner": "cristiangirlea",
-  "checked_at": "2026-11-29 12:12 UTC",
-  "period_start": "2025-11-30",
-  "period_end": "2026-11-29",
+  "checked_at": "2026-11-30 13:59 UTC",
+  "period_start": "2025-12-01",
+  "period_end": "2026-11-30",
   "repository_scope": "Public, owned, non-fork, non-archived repositories",
   "repositories": 41,
   "stars": 4,
@@ -156,11 +156,11 @@
       "color": "#555555"
     }
   ],
-  "calendar_contributions": 12424,
+  "calendar_contributions": 12430,
   "public_commits": 4816,
-  "active_days": 85,
+  "active_days": 86,
   "streaks": {
-    "current": 6,
+    "current": 1,
     "longest": 32
   }
 }
