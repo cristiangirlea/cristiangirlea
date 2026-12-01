@@ -1,8 +1,8 @@
 {
   "owner": "cristiangirlea",
-  "checked_at": "2026-11-30 13:59 UTC",
-  "period_start": "2025-12-01",
-  "period_end": "2026-11-30",
+  "checked_at": "2026-12-01 21:34 UTC",
+  "period_start": "2025-12-02",
+  "period_end": "2026-12-01",
   "repository_scope": "Public, owned, non-fork, non-archived repositories",
   "repositories": 41,
   "stars": 4,
@@ -52,22 +52,22 @@
   "languages": [
     {
       "name": "Go",
-      "bytes": 14241689,
+      "bytes": 14498138,
       "color": "#00ADD8"
     },
     {
       "name": "Rust",
-      "bytes": 3178190,
+      "bytes": 3291958,
       "color": "#dea584"
     },
     {
       "name": "TypeScript",
-      "bytes": 1599800,
+      "bytes": 1665798,
       "color": "#3178c6"
     },
     {
       "name": "Python",
-      "bytes": 1312323,
+      "bytes": 1317167,
       "color": "#3572A5"
     },
     {
@@ -92,12 +92,12 @@
     },
     {
       "name": "CSS",
-      "bytes": 85191,
+      "bytes": 85589,
       "color": "#663399"
     },
     {
       "name": "C++",
-      "bytes": 62496,
+      "bytes": 65049,
       "color": "#f34b7d"
     },
     {
@@ -114,6 +114,11 @@
       "name": "Go Template",
       "bytes": 35512,
       "color": "#00ADD8"
+    },
+    {
+      "name": "Objective-C",
+      "bytes": 32299,
+      "color": "#438eff"
     },
     {
       "name": "PLpgSQL",
@@ -146,21 +151,16 @@
       "color": "#DA3434"
     },
     {
-      "name": "Objective-C",
-      "bytes": 3373,
-      "color": "#438eff"
-    },
-    {
       "name": "C",
       "bytes": 1918,
       "color": "#555555"
     }
   ],
-  "calendar_contributions": 12430,
-  "public_commits": 4816,
-  "active_days": 86,
+  "calendar_contributions": 12760,
+  "public_commits": 4934,
+  "active_days": 87,
   "streaks": {
-    "current": 1,
+    "current": 2,
     "longest": 32
   }
 }
