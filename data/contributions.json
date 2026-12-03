@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-01 21:34 UTC",
+  "checked_at": "2026-12-03 02:41 UTC",
   "owner": "cristiangirlea",
   "repositories": [
     {
       "name": "golang/go",
-      "merged": 6,
-      "open": 17,
+      "merged": 7,
+      "open": 16,
       "closed": 0,
       "draft": 0,
-      "stars": 140036,
+      "stars": 139721,
       "gerrit": [
         {
           "pr": "https://github.com/golang/go/pull/81545",
@@ -103,7 +103,7 @@
         {
           "pr": "https://github.com/golang/go/pull/81940",
           "number": 81940,
-          "state": "open",
+          "state": "merged",
           "url": "https://go-review.googlesource.com/c/go/+/843145"
         },
         {
@@ -167,6 +167,10 @@
           "evidence": "https://go-review.googlesource.com/c/go/+/839786"
         },
         {
+          "pr": "https://github.com/golang/go/pull/81940",
+          "evidence": "https://go-review.googlesource.com/c/go/+/843145"
+        },
+        {
           "pr": "https://github.com/golang/go/pull/82900",
           "evidence": "https://go-review.googlesource.com/c/go/+/860581"
         },
@@ -182,7 +186,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 35303,
+      "stars": 35345,
       "gerrit": [],
       "merged_prs": []
     },
@@ -192,7 +196,7 @@
       "open": 2,
       "closed": 5,
       "draft": 0,
-      "stars": 24268,
+      "stars": 24274,
       "gerrit": [],
       "merged_prs": []
     },
@@ -202,7 +206,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 11402,
+      "stars": 11412,
       "gerrit": [],
       "merged_prs": [
         {
@@ -217,7 +221,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 4702,
+      "stars": 4706,
       "gerrit": [],
       "merged_prs": []
     },
@@ -227,7 +231,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 4058,
+      "stars": 4057,
       "gerrit": [],
       "merged_prs": [
         {
@@ -242,7 +246,7 @@
       "open": 3,
       "closed": 1,
       "draft": 0,
-      "stars": 3885,
+      "stars": 3886,
       "gerrit": [],
       "merged_prs": []
     },
@@ -505,7 +509,7 @@
       "open": 1,
       "closed": 0,
       "draft": 0,
-      "stars": 15,
+      "stars": 16,
       "gerrit": [],
       "merged_prs": []
     }
