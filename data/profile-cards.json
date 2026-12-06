@@ -1,10 +1,10 @@
 {
   "owner": "cristiangirlea",
-  "checked_at": "2026-12-05 12:16 UTC",
-  "period_start": "2025-12-06",
-  "period_end": "2026-12-05",
+  "checked_at": "2026-12-06 12:13 UTC",
+  "period_start": "2025-12-07",
+  "period_end": "2026-12-06",
   "repository_scope": "Public, owned, non-fork, non-archived repositories",
-  "repositories": 41,
+  "repositories": 42,
   "stars": 4,
   "repository_names": [
     "cristiangirlea/GitReportGenerator",
@@ -22,6 +22,7 @@
     "cristiangirlea/cra-release-desk",
     "cristiangirlea/cristiangirlea",
     "cristiangirlea/dodgeball",
+    "cristiangirlea/feedback-analyser",
     "cristiangirlea/fuel-cost-backend",
     "cristiangirlea/fuel-cost-mobile",
     "cristiangirlea/fuel-cost-platform",
@@ -52,12 +53,12 @@
   "languages": [
     {
       "name": "Go",
-      "bytes": 14707039,
+      "bytes": 14719604,
       "color": "#00ADD8"
     },
     {
       "name": "Rust",
-      "bytes": 3498852,
+      "bytes": 3500199,
       "color": "#dea584"
     },
     {
@@ -67,7 +68,7 @@
     },
     {
       "name": "Python",
-      "bytes": 1317730,
+      "bytes": 1392563,
       "color": "#3572A5"
     },
     {
@@ -77,7 +78,7 @@
     },
     {
       "name": "Shell",
-      "bytes": 660079,
+      "bytes": 661858,
       "color": "#89e051"
     },
     {
@@ -126,14 +127,14 @@
       "color": "#336790"
     },
     {
+      "name": "HTML",
+      "bytes": 30013,
+      "color": "#e34c26"
+    },
+    {
       "name": "Java",
       "bytes": 27358,
       "color": "#b07219"
-    },
-    {
-      "name": "HTML",
-      "bytes": 26107,
-      "color": "#e34c26"
     },
     {
       "name": "Dockerfile",
@@ -156,8 +157,8 @@
       "color": "#555555"
     }
   ],
-  "calendar_contributions": 13426,
-  "public_commits": 5130,
+  "calendar_contributions": 13582,
+  "public_commits": 5177,
   "active_days": 91,
   "streaks": {
     "current": 6,

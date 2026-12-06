@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-05 12:16 UTC",
+  "checked_at": "2026-12-06 12:13 UTC",
   "owner": "cristiangirlea",
   "repositories": [
     {
       "name": "golang/go",
       "merged": 7,
-      "open": 20,
+      "open": 24,
       "closed": 0,
       "draft": 0,
-      "stars": 139483,
+      "stars": 139508,
       "gerrit": [
         {
           "pr": "https://github.com/golang/go/pull/81545",
@@ -171,6 +171,30 @@
           "number": 83702,
           "state": "open",
           "url": "https://go-review.googlesource.com/c/go/+/870124"
+        },
+        {
+          "pr": "https://github.com/golang/go/pull/83735",
+          "number": 83735,
+          "state": "open",
+          "url": "https://go-review.googlesource.com/c/go/+/868606"
+        },
+        {
+          "pr": "https://github.com/golang/go/pull/83737",
+          "number": 83737,
+          "state": "open",
+          "url": "https://go-review.googlesource.com/c/go/+/870501"
+        },
+        {
+          "pr": "https://github.com/golang/go/pull/83738",
+          "number": 83738,
+          "state": "open",
+          "url": "https://go-review.googlesource.com/c/go/+/870462"
+        },
+        {
+          "pr": "https://github.com/golang/go/pull/83740",
+          "number": 83740,
+          "state": "open",
+          "url": "https://go-review.googlesource.com/c/go/+/870482"
         }
       ],
       "merged_prs": [
@@ -210,7 +234,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 35402,
+      "stars": 35405,
       "gerrit": [],
       "merged_prs": []
     },
@@ -220,7 +244,7 @@
       "open": 2,
       "closed": 5,
       "draft": 0,
-      "stars": 24287,
+      "stars": 24291,
       "gerrit": [],
       "merged_prs": []
     },
@@ -230,7 +254,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 11418,
+      "stars": 11421,
       "gerrit": [],
       "merged_prs": [
         {
@@ -245,7 +269,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 4709,
+      "stars": 4710,
       "gerrit": [],
       "merged_prs": []
     },
@@ -270,7 +294,7 @@
       "open": 3,
       "closed": 1,
       "draft": 0,
-      "stars": 3886,
+      "stars": 3887,
       "gerrit": [],
       "merged_prs": []
     },
@@ -326,7 +350,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 955,
+      "stars": 956,
       "gerrit": [],
       "merged_prs": []
     },
@@ -371,7 +395,7 @@
       "open": 0,
       "closed": 2,
       "draft": 0,
-      "stars": 731,
+      "stars": 732,
       "gerrit": [],
       "merged_prs": []
     },
@@ -388,6 +412,23 @@
           "number": 39,
           "state": "open",
           "url": "https://go-review.googlesource.com/c/image/+/842805"
+        }
+      ],
+      "merged_prs": []
+    },
+    {
+      "name": "golang/vuln",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "draft": 0,
+      "stars": 536,
+      "gerrit": [
+        {
+          "pr": "https://github.com/golang/vuln/pull/17",
+          "number": 17,
+          "state": "open",
+          "url": "https://go-review.googlesource.com/c/vuln/+/869467"
         }
       ],
       "merged_prs": []
@@ -424,7 +465,7 @@
     {
       "name": "canonical/operator",
       "merged": 1,
-      "open": 1,
+      "open": 2,
       "closed": 2,
       "draft": 0,
       "stars": 268,
