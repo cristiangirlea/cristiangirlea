@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06 12:13 UTC",
+  "checked_at": "2026-12-07 13:51 UTC",
   "owner": "cristiangirlea",
   "repositories": [
     {
@@ -8,7 +8,7 @@
       "open": 24,
       "closed": 0,
       "draft": 0,
-      "stars": 139508,
+      "stars": 139534,
       "gerrit": [
         {
           "pr": "https://github.com/golang/go/pull/81545",
@@ -244,7 +244,7 @@
       "open": 2,
       "closed": 5,
       "draft": 0,
-      "stars": 24291,
+      "stars": 24296,
       "gerrit": [],
       "merged_prs": []
     },
@@ -254,7 +254,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 11421,
+      "stars": 11419,
       "gerrit": [],
       "merged_prs": [
         {
@@ -291,7 +291,7 @@
     {
       "name": "canonical/cloud-init",
       "merged": 0,
-      "open": 3,
+      "open": 5,
       "closed": 1,
       "draft": 0,
       "stars": 3887,
@@ -422,7 +422,7 @@
       "open": 1,
       "closed": 0,
       "draft": 0,
-      "stars": 536,
+      "stars": 537,
       "gerrit": [
         {
           "pr": "https://github.com/golang/vuln/pull/17",
@@ -465,7 +465,7 @@
     {
       "name": "canonical/operator",
       "merged": 1,
-      "open": 2,
+      "open": 4,
       "closed": 2,
       "draft": 0,
       "stars": 268,
@@ -483,7 +483,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 217,
+      "stars": 218,
       "gerrit": [],
       "merged_prs": [
         {
@@ -543,7 +543,7 @@
     {
       "name": "canonical/concierge",
       "merged": 1,
-      "open": 0,
+      "open": 1,
       "closed": 0,
       "draft": 0,
       "stars": 19,
