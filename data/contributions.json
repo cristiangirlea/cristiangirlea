@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07 13:51 UTC",
+  "checked_at": "2026-12-08 14:41 UTC",
   "owner": "cristiangirlea",
   "repositories": [
     {
@@ -8,7 +8,7 @@
       "open": 24,
       "closed": 0,
       "draft": 0,
-      "stars": 139534,
+      "stars": 139559,
       "gerrit": [
         {
           "pr": "https://github.com/golang/go/pull/81545",
@@ -234,7 +234,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 35405,
+      "stars": 35406,
       "gerrit": [],
       "merged_prs": []
     },
@@ -244,7 +244,17 @@
       "open": 2,
       "closed": 5,
       "draft": 0,
-      "stars": 24296,
+      "stars": 24302,
+      "gerrit": [],
+      "merged_prs": []
+    },
+    {
+      "name": "goreleaser/goreleaser",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "draft": 0,
+      "stars": 16196,
       "gerrit": [],
       "merged_prs": []
     },
@@ -254,7 +264,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 11419,
+      "stars": 11423,
       "gerrit": [],
       "merged_prs": [
         {
@@ -262,6 +272,16 @@
           "evidence": "https://github.com/microsoft/winget-pkgs/pull/446584"
         }
       ]
+    },
+    {
+      "name": "python/typeshed",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "draft": 0,
+      "stars": 5162,
+      "gerrit": [],
+      "merged_prs": []
     },
     {
       "name": "docker/docs",
@@ -279,7 +299,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 4057,
+      "stars": 4059,
       "gerrit": [],
       "merged_prs": [
         {
@@ -294,7 +314,7 @@
       "open": 5,
       "closed": 1,
       "draft": 0,
-      "stars": 3887,
+      "stars": 3890,
       "gerrit": [],
       "merged_prs": []
     },
@@ -350,7 +370,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 956,
+      "stars": 957,
       "gerrit": [],
       "merged_prs": []
     },
@@ -360,7 +380,7 @@
       "open": 4,
       "closed": 0,
       "draft": 0,
-      "stars": 814,
+      "stars": 815,
       "gerrit": [
         {
           "pr": "https://github.com/golang/text/pull/72",
@@ -465,9 +485,9 @@
     {
       "name": "canonical/operator",
       "merged": 1,
-      "open": 4,
+      "open": 5,
       "closed": 2,
-      "draft": 0,
+      "draft": 1,
       "stars": 268,
       "gerrit": [],
       "merged_prs": [
@@ -539,6 +559,16 @@
           "evidence": "https://github.com/temporalio/terraform-provider-temporalcloud/pull/444"
         }
       ]
+    },
+    {
+      "name": "canonical/jubilant",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "draft": 0,
+      "stars": 22,
+      "gerrit": [],
+      "merged_prs": []
     },
     {
       "name": "canonical/concierge",
