@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-08 14:41 UTC",
+  "checked_at": "2026-12-09 17:01 UTC",
   "owner": "cristiangirlea",
   "repositories": [
     {
       "name": "golang/go",
-      "merged": 7,
-      "open": 24,
-      "closed": 0,
+      "merged": 8,
+      "open": 21,
+      "closed": 2,
       "draft": 0,
-      "stars": 139559,
+      "stars": 139498,
       "gerrit": [
         {
           "pr": "https://github.com/golang/go/pull/81545",
@@ -31,7 +31,7 @@
         {
           "pr": "https://github.com/golang/go/pull/81563",
           "number": 81563,
-          "state": "open",
+          "state": "merged",
           "url": "https://go-review.googlesource.com/c/go/+/833565"
         },
         {
@@ -181,13 +181,13 @@
         {
           "pr": "https://github.com/golang/go/pull/83737",
           "number": 83737,
-          "state": "open",
+          "state": "closed",
           "url": "https://go-review.googlesource.com/c/go/+/870501"
         },
         {
           "pr": "https://github.com/golang/go/pull/83738",
           "number": 83738,
-          "state": "open",
+          "state": "closed",
           "url": "https://go-review.googlesource.com/c/go/+/870462"
         },
         {
@@ -205,6 +205,10 @@
         {
           "pr": "https://github.com/golang/go/pull/81562",
           "evidence": "https://go-review.googlesource.com/c/go/+/833584"
+        },
+        {
+          "pr": "https://github.com/golang/go/pull/81563",
+          "evidence": "https://go-review.googlesource.com/c/go/+/833565"
         },
         {
           "pr": "https://github.com/golang/go/pull/81782",
@@ -234,7 +238,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 35406,
+      "stars": 35413,
       "gerrit": [],
       "merged_prs": []
     },
@@ -244,7 +248,7 @@
       "open": 2,
       "closed": 5,
       "draft": 0,
-      "stars": 24302,
+      "stars": 24304,
       "gerrit": [],
       "merged_prs": []
     },
@@ -254,7 +258,7 @@
       "open": 1,
       "closed": 0,
       "draft": 0,
-      "stars": 16196,
+      "stars": 16199,
       "gerrit": [],
       "merged_prs": []
     },
@@ -264,7 +268,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 11423,
+      "stars": 11425,
       "gerrit": [],
       "merged_prs": [
         {
@@ -314,7 +318,7 @@
       "open": 5,
       "closed": 1,
       "draft": 0,
-      "stars": 3890,
+      "stars": 3891,
       "gerrit": [],
       "merged_prs": []
     },
@@ -324,7 +328,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 3366,
+      "stars": 3367,
       "gerrit": [
         {
           "pr": "https://github.com/golang/crypto/pull/379",
@@ -341,7 +345,7 @@
       "open": 2,
       "closed": 1,
       "draft": 0,
-      "stars": 3045,
+      "stars": 3046,
       "gerrit": [
         {
           "pr": "https://github.com/golang/net/pull/269",
@@ -370,7 +374,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 957,
+      "stars": 958,
       "gerrit": [],
       "merged_prs": []
     },
@@ -484,16 +488,20 @@
     },
     {
       "name": "canonical/operator",
-      "merged": 1,
-      "open": 5,
+      "merged": 2,
+      "open": 4,
       "closed": 2,
-      "draft": 1,
+      "draft": 0,
       "stars": 268,
       "gerrit": [],
       "merged_prs": [
         {
           "pr": "https://github.com/canonical/operator/pull/2778",
           "evidence": "https://github.com/canonical/operator/pull/2778"
+        },
+        {
+          "pr": "https://github.com/canonical/operator/pull/3053",
+          "evidence": "https://github.com/canonical/operator/pull/3053"
         }
       ]
     },
@@ -562,18 +570,23 @@
     },
     {
       "name": "canonical/jubilant",
-      "merged": 0,
-      "open": 1,
+      "merged": 1,
+      "open": 0,
       "closed": 0,
       "draft": 0,
       "stars": 22,
       "gerrit": [],
-      "merged_prs": []
+      "merged_prs": [
+        {
+          "pr": "https://github.com/canonical/jubilant/pull/493",
+          "evidence": "https://github.com/canonical/jubilant/pull/493"
+        }
+      ]
     },
     {
       "name": "canonical/concierge",
-      "merged": 1,
-      "open": 1,
+      "merged": 2,
+      "open": 0,
       "closed": 0,
       "draft": 0,
       "stars": 19,
@@ -582,6 +595,10 @@
         {
           "pr": "https://github.com/canonical/concierge/pull/277",
           "evidence": "https://github.com/canonical/concierge/pull/277"
+        },
+        {
+          "pr": "https://github.com/canonical/concierge/pull/322",
+          "evidence": "https://github.com/canonical/concierge/pull/322"
         }
       ]
     },

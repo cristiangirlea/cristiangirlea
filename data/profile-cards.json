@@ -1,8 +1,8 @@
 {
   "owner": "cristiangirlea",
-  "checked_at": "2026-12-08 14:41 UTC",
-  "period_start": "2025-12-09",
-  "period_end": "2026-12-08",
+  "checked_at": "2026-12-09 17:01 UTC",
+  "period_start": "2025-12-10",
+  "period_end": "2026-12-09",
   "repository_scope": "Public, owned, non-fork, non-archived repositories",
   "repositories": 42,
   "stars": 4,
@@ -53,37 +53,37 @@
   "languages": [
     {
       "name": "Go",
-      "bytes": 14964807,
+      "bytes": 14983024,
       "color": "#00ADD8"
     },
     {
       "name": "Rust",
-      "bytes": 3521750,
+      "bytes": 3523305,
       "color": "#dea584"
     },
     {
       "name": "Python",
-      "bytes": 2371344,
+      "bytes": 2402043,
       "color": "#3572A5"
     },
     {
-      "name": "TypeScript",
-      "bytes": 2097944,
-      "color": "#3178c6"
-    },
-    {
       "name": "PHP",
-      "bytes": 1620194,
+      "bytes": 2278624,
       "color": "#4F5D95"
     },
     {
+      "name": "TypeScript",
+      "bytes": 2210607,
+      "color": "#3178c6"
+    },
+    {
       "name": "Shell",
-      "bytes": 795396,
+      "bytes": 814346,
       "color": "#89e051"
     },
     {
       "name": "JavaScript",
-      "bytes": 308856,
+      "bytes": 316352,
       "color": "#f1e05a"
     },
     {
@@ -108,7 +108,7 @@
     },
     {
       "name": "Makefile",
-      "bytes": 40129,
+      "bytes": 40153,
       "color": "#427819"
     },
     {
@@ -133,7 +133,7 @@
     },
     {
       "name": "Dockerfile",
-      "bytes": 30257,
+      "bytes": 31177,
       "color": "#384d54"
     },
     {
@@ -162,11 +162,11 @@
       "color": "#555555"
     }
   ],
-  "calendar_contributions": 14613,
-  "public_commits": 5402,
-  "active_days": 93,
+  "calendar_contributions": 14854,
+  "public_commits": 5479,
+  "active_days": 94,
   "streaks": {
-    "current": 2,
+    "current": 3,
     "longest": 32
   }
 }
