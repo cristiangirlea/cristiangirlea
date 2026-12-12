@@ -1,11 +1,11 @@
 {
   "owner": "cristiangirlea",
-  "checked_at": "2026-12-09 17:01 UTC",
-  "period_start": "2025-12-10",
-  "period_end": "2026-12-09",
+  "checked_at": "2026-12-12 18:34 UTC",
+  "period_start": "2025-12-13",
+  "period_end": "2026-12-12",
   "repository_scope": "Public, owned, non-fork, non-archived repositories",
-  "repositories": 42,
-  "stars": 4,
+  "repositories": 43,
+  "stars": 5,
   "repository_names": [
     "cristiangirlea/GitReportGenerator",
     "cristiangirlea/OScapeDLCapture",
@@ -17,6 +17,7 @@
     "cristiangirlea/adanext-guides",
     "cristiangirlea/adanext-map",
     "cristiangirlea/adanext-os",
+    "cristiangirlea/adanext-platform",
     "cristiangirlea/classify-sessions",
     "cristiangirlea/claude-sdlc-kit",
     "cristiangirlea/cra-release-desk",
@@ -53,7 +54,7 @@
   "languages": [
     {
       "name": "Go",
-      "bytes": 14983024,
+      "bytes": 15324678,
       "color": "#00ADD8"
     },
     {
@@ -63,7 +64,7 @@
     },
     {
       "name": "Python",
-      "bytes": 2402043,
+      "bytes": 3391239,
       "color": "#3572A5"
     },
     {
@@ -73,28 +74,28 @@
     },
     {
       "name": "TypeScript",
-      "bytes": 2210607,
+      "bytes": 2210879,
       "color": "#3178c6"
     },
     {
       "name": "Shell",
-      "bytes": 814346,
+      "bytes": 867103,
       "color": "#89e051"
     },
     {
       "name": "JavaScript",
-      "bytes": 316352,
+      "bytes": 321193,
       "color": "#f1e05a"
+    },
+    {
+      "name": "Kotlin",
+      "bytes": 171506,
+      "color": "#A97BFF"
     },
     {
       "name": "PowerShell",
       "bytes": 161046,
       "color": "#012456"
-    },
-    {
-      "name": "Kotlin",
-      "bytes": 129279,
-      "color": "#A97BFF"
     },
     {
       "name": "CSS",
@@ -108,7 +109,7 @@
     },
     {
       "name": "Makefile",
-      "bytes": 40153,
+      "bytes": 42828,
       "color": "#427819"
     },
     {
@@ -133,7 +134,7 @@
     },
     {
       "name": "Dockerfile",
-      "bytes": 31177,
+      "bytes": 31342,
       "color": "#384d54"
     },
     {
@@ -162,11 +163,11 @@
       "color": "#555555"
     }
   ],
-  "calendar_contributions": 14854,
-  "public_commits": 5479,
-  "active_days": 94,
+  "calendar_contributions": 15449,
+  "public_commits": 5749,
+  "active_days": 97,
   "streaks": {
-    "current": 3,
+    "current": 6,
     "longest": 32
   }
 }
