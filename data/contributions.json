@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13 18:02 UTC",
+  "checked_at": "2026-12-14 19:41 UTC",
   "owner": "cristiangirlea",
   "repositories": [
     {
@@ -8,7 +8,7 @@
       "open": 21,
       "closed": 2,
       "draft": 0,
-      "stars": 139466,
+      "stars": 139478,
       "gerrit": [
         {
           "pr": "https://github.com/golang/go/pull/81545",
@@ -238,7 +238,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 35414,
+      "stars": 35417,
       "gerrit": [],
       "merged_prs": []
     },
@@ -248,7 +248,7 @@
       "open": 2,
       "closed": 5,
       "draft": 0,
-      "stars": 24325,
+      "stars": 24327,
       "gerrit": [],
       "merged_prs": []
     },
@@ -258,7 +258,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 16216,
+      "stars": 16220,
       "gerrit": [],
       "merged_prs": [
         {
@@ -273,7 +273,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 11440,
+      "stars": 11443,
       "gerrit": [],
       "merged_prs": [
         {
@@ -288,7 +288,7 @@
       "open": 1,
       "closed": 0,
       "draft": 0,
-      "stars": 5163,
+      "stars": 5164,
       "gerrit": [],
       "merged_prs": []
     },
@@ -308,7 +308,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 4058,
+      "stars": 4059,
       "gerrit": [],
       "merged_prs": [
         {
@@ -333,7 +333,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 3367,
+      "stars": 3368,
       "gerrit": [
         {
           "pr": "https://github.com/golang/crypto/pull/379",
@@ -350,7 +350,7 @@
       "open": 2,
       "closed": 1,
       "draft": 0,
-      "stars": 3046,
+      "stars": 3044,
       "gerrit": [
         {
           "pr": "https://github.com/golang/net/pull/269",
@@ -451,7 +451,7 @@
       "open": 1,
       "closed": 0,
       "draft": 0,
-      "stars": 538,
+      "stars": 539,
       "gerrit": [
         {
           "pr": "https://github.com/golang/vuln/pull/17",
