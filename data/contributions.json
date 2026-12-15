@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14 19:41 UTC",
+  "checked_at": "2026-12-15 23:28 UTC",
   "owner": "cristiangirlea",
   "repositories": [
     {
@@ -8,7 +8,7 @@
       "open": 21,
       "closed": 2,
       "draft": 0,
-      "stars": 139478,
+      "stars": 138277,
       "gerrit": [
         {
           "pr": "https://github.com/golang/go/pull/81545",
@@ -238,7 +238,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 35417,
+      "stars": 35419,
       "gerrit": [],
       "merged_prs": []
     },
@@ -248,7 +248,7 @@
       "open": 2,
       "closed": 5,
       "draft": 0,
-      "stars": 24327,
+      "stars": 24332,
       "gerrit": [],
       "merged_prs": []
     },
@@ -258,7 +258,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 16220,
+      "stars": 16224,
       "gerrit": [],
       "merged_prs": [
         {
@@ -273,7 +273,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 11443,
+      "stars": 11449,
       "gerrit": [],
       "merged_prs": [
         {
@@ -288,7 +288,7 @@
       "open": 1,
       "closed": 0,
       "draft": 0,
-      "stars": 5164,
+      "stars": 5165,
       "gerrit": [],
       "merged_prs": []
     },
@@ -323,7 +323,7 @@
       "open": 5,
       "closed": 1,
       "draft": 0,
-      "stars": 3892,
+      "stars": 3894,
       "gerrit": [],
       "merged_prs": []
     },
@@ -333,7 +333,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 3368,
+      "stars": 3367,
       "gerrit": [
         {
           "pr": "https://github.com/golang/crypto/pull/379",
@@ -350,7 +350,7 @@
       "open": 2,
       "closed": 1,
       "draft": 0,
-      "stars": 3044,
+      "stars": 3045,
       "gerrit": [
         {
           "pr": "https://github.com/golang/net/pull/269",
@@ -585,6 +585,25 @@
         {
           "pr": "https://github.com/canonical/jubilant/pull/493",
           "evidence": "https://github.com/canonical/jubilant/pull/493"
+        }
+      ]
+    },
+    {
+      "name": "amkkoussay/Mersad",
+      "merged": 2,
+      "open": 0,
+      "closed": 0,
+      "draft": 0,
+      "stars": 21,
+      "gerrit": [],
+      "merged_prs": [
+        {
+          "pr": "https://github.com/amkkoussay/Mersad/pull/14",
+          "evidence": "https://github.com/amkkoussay/Mersad/pull/14"
+        },
+        {
+          "pr": "https://github.com/amkkoussay/Mersad/pull/15",
+          "evidence": "https://github.com/amkkoussay/Mersad/pull/15"
         }
       ]
     },
