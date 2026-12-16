@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15 23:28 UTC",
+  "checked_at": "2026-12-16 14:37 UTC",
   "owner": "cristiangirlea",
   "repositories": [
     {
@@ -8,7 +8,7 @@
       "open": 21,
       "closed": 2,
       "draft": 0,
-      "stars": 138277,
+      "stars": 138291,
       "gerrit": [
         {
           "pr": "https://github.com/golang/go/pull/81545",
@@ -238,7 +238,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 35419,
+      "stars": 35422,
       "gerrit": [],
       "merged_prs": []
     },
@@ -248,7 +248,7 @@
       "open": 2,
       "closed": 5,
       "draft": 0,
-      "stars": 24332,
+      "stars": 24336,
       "gerrit": [],
       "merged_prs": []
     },
@@ -258,7 +258,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 16224,
+      "stars": 16226,
       "gerrit": [],
       "merged_prs": [
         {
@@ -273,7 +273,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 11449,
+      "stars": 11455,
       "gerrit": [],
       "merged_prs": [
         {
@@ -451,7 +451,7 @@
       "open": 1,
       "closed": 0,
       "draft": 0,
-      "stars": 539,
+      "stars": 540,
       "gerrit": [
         {
           "pr": "https://github.com/golang/vuln/pull/17",
@@ -493,8 +493,8 @@
     },
     {
       "name": "canonical/operator",
-      "merged": 2,
-      "open": 5,
+      "merged": 3,
+      "open": 4,
       "closed": 2,
       "draft": 0,
       "stars": 268,
@@ -507,6 +507,10 @@
         {
           "pr": "https://github.com/canonical/operator/pull/3053",
           "evidence": "https://github.com/canonical/operator/pull/3053"
+        },
+        {
+          "pr": "https://github.com/canonical/operator/pull/3078",
+          "evidence": "https://github.com/canonical/operator/pull/3078"
         }
       ]
     },
