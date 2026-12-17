@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16 14:37 UTC",
+  "checked_at": "2026-12-17 10:07 UTC",
   "owner": "cristiangirlea",
   "repositories": [
     {
@@ -8,7 +8,7 @@
       "open": 21,
       "closed": 2,
       "draft": 0,
-      "stars": 138291,
+      "stars": 138315,
       "gerrit": [
         {
           "pr": "https://github.com/golang/go/pull/81545",
@@ -238,7 +238,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 35422,
+      "stars": 35425,
       "gerrit": [],
       "merged_prs": []
     },
@@ -248,7 +248,7 @@
       "open": 2,
       "closed": 5,
       "draft": 0,
-      "stars": 24336,
+      "stars": 24341,
       "gerrit": [],
       "merged_prs": []
     },
@@ -319,13 +319,18 @@
     },
     {
       "name": "canonical/cloud-init",
-      "merged": 0,
-      "open": 5,
+      "merged": 1,
+      "open": 4,
       "closed": 1,
       "draft": 0,
       "stars": 3894,
       "gerrit": [],
-      "merged_prs": []
+      "merged_prs": [
+        {
+          "pr": "https://github.com/canonical/cloud-init/pull/7327",
+          "evidence": "https://github.com/canonical/cloud-init/pull/7327"
+        }
+      ]
     },
     {
       "name": "golang/crypto",
@@ -333,7 +338,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 3367,
+      "stars": 3366,
       "gerrit": [
         {
           "pr": "https://github.com/golang/crypto/pull/379",
@@ -578,6 +583,25 @@
       ]
     },
     {
+      "name": "amkkoussay/Mersad",
+      "merged": 2,
+      "open": 0,
+      "closed": 0,
+      "draft": 0,
+      "stars": 25,
+      "gerrit": [],
+      "merged_prs": [
+        {
+          "pr": "https://github.com/amkkoussay/Mersad/pull/14",
+          "evidence": "https://github.com/amkkoussay/Mersad/pull/14"
+        },
+        {
+          "pr": "https://github.com/amkkoussay/Mersad/pull/15",
+          "evidence": "https://github.com/amkkoussay/Mersad/pull/15"
+        }
+      ]
+    },
+    {
       "name": "canonical/jubilant",
       "merged": 1,
       "open": 0,
@@ -589,25 +613,6 @@
         {
           "pr": "https://github.com/canonical/jubilant/pull/493",
           "evidence": "https://github.com/canonical/jubilant/pull/493"
-        }
-      ]
-    },
-    {
-      "name": "amkkoussay/Mersad",
-      "merged": 2,
-      "open": 0,
-      "closed": 0,
-      "draft": 0,
-      "stars": 21,
-      "gerrit": [],
-      "merged_prs": [
-        {
-          "pr": "https://github.com/amkkoussay/Mersad/pull/14",
-          "evidence": "https://github.com/amkkoussay/Mersad/pull/14"
-        },
-        {
-          "pr": "https://github.com/amkkoussay/Mersad/pull/15",
-          "evidence": "https://github.com/amkkoussay/Mersad/pull/15"
         }
       ]
     },
@@ -655,7 +660,7 @@
       "open": 1,
       "closed": 0,
       "draft": 0,
-      "stars": 16,
+      "stars": 17,
       "gerrit": [],
       "merged_prs": []
     }
