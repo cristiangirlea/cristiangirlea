@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19 09:26 UTC",
+  "checked_at": "2026-12-21 10:54 UTC",
   "owner": "cristiangirlea",
   "repositories": [
     {
@@ -8,7 +8,7 @@
       "open": 21,
       "closed": 2,
       "draft": 0,
-      "stars": 138354,
+      "stars": 138407,
       "gerrit": [
         {
           "pr": "https://github.com/golang/go/pull/81545",
@@ -238,7 +238,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 35426,
+      "stars": 35430,
       "gerrit": [],
       "merged_prs": []
     },
@@ -248,7 +248,7 @@
       "open": 2,
       "closed": 5,
       "draft": 0,
-      "stars": 24350,
+      "stars": 24364,
       "gerrit": [],
       "merged_prs": []
     },
@@ -258,7 +258,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 16224,
+      "stars": 16222,
       "gerrit": [],
       "merged_prs": [
         {
@@ -273,7 +273,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 11460,
+      "stars": 11473,
       "gerrit": [],
       "merged_prs": [
         {
@@ -284,13 +284,18 @@
     },
     {
       "name": "python/typeshed",
-      "merged": 0,
-      "open": 1,
+      "merged": 1,
+      "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 5166,
+      "stars": 5167,
       "gerrit": [],
-      "merged_prs": []
+      "merged_prs": [
+        {
+          "pr": "https://github.com/python/typeshed/pull/17085",
+          "evidence": "https://github.com/python/typeshed/pull/17085"
+        }
+      ]
     },
     {
       "name": "docker/docs",
@@ -298,7 +303,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 4710,
+      "stars": 4712,
       "gerrit": [],
       "merged_prs": []
     },
@@ -323,7 +328,7 @@
       "open": 4,
       "closed": 1,
       "draft": 0,
-      "stars": 3897,
+      "stars": 3904,
       "gerrit": [],
       "merged_prs": [
         {
@@ -439,7 +444,7 @@
       "open": 1,
       "closed": 0,
       "draft": 0,
-      "stars": 554,
+      "stars": 555,
       "gerrit": [
         {
           "pr": "https://github.com/golang/image/pull/39",
@@ -558,7 +563,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 57,
+      "stars": 60,
       "gerrit": [],
       "merged_prs": [
         {
@@ -576,6 +581,25 @@
       ]
     },
     {
+      "name": "amkkoussay/Mirsad",
+      "merged": 2,
+      "open": 0,
+      "closed": 0,
+      "draft": 0,
+      "stars": 29,
+      "gerrit": [],
+      "merged_prs": [
+        {
+          "pr": "https://github.com/amkkoussay/Mirsad/pull/14",
+          "evidence": "https://github.com/amkkoussay/Mirsad/pull/14"
+        },
+        {
+          "pr": "https://github.com/amkkoussay/Mirsad/pull/15",
+          "evidence": "https://github.com/amkkoussay/Mirsad/pull/15"
+        }
+      ]
+    },
+    {
       "name": "temporalio/terraform-provider-temporalcloud",
       "merged": 1,
       "open": 0,
@@ -587,25 +611,6 @@
         {
           "pr": "https://github.com/temporalio/terraform-provider-temporalcloud/pull/444",
           "evidence": "https://github.com/temporalio/terraform-provider-temporalcloud/pull/444"
-        }
-      ]
-    },
-    {
-      "name": "amkkoussay/Mersad",
-      "merged": 2,
-      "open": 0,
-      "closed": 0,
-      "draft": 0,
-      "stars": 26,
-      "gerrit": [],
-      "merged_prs": [
-        {
-          "pr": "https://github.com/amkkoussay/Mersad/pull/14",
-          "evidence": "https://github.com/amkkoussay/Mersad/pull/14"
-        },
-        {
-          "pr": "https://github.com/amkkoussay/Mersad/pull/15",
-          "evidence": "https://github.com/amkkoussay/Mersad/pull/15"
         }
       ]
     },
