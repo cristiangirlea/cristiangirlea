@@ -1,8 +1,8 @@
 {
   "owner": "cristiangirlea",
-  "checked_at": "2026-12-22 10:30 UTC",
-  "period_start": "2025-12-23",
-  "period_end": "2026-12-22",
+  "checked_at": "2026-12-23 10:29 UTC",
+  "period_start": "2025-12-24",
+  "period_end": "2026-12-23",
   "repository_scope": "Public, owned, non-fork, non-archived repositories",
   "repositories": 45,
   "stars": 15,
@@ -56,12 +56,12 @@
   "languages": [
     {
       "name": "Go",
-      "bytes": 17845918,
+      "bytes": 18386118,
       "color": "#00ADD8"
     },
     {
       "name": "Python",
-      "bytes": 4546276,
+      "bytes": 4650721,
       "color": "#3572A5"
     },
     {
@@ -76,27 +76,27 @@
     },
     {
       "name": "TypeScript",
-      "bytes": 2282798,
+      "bytes": 2299391,
       "color": "#3178c6"
     },
     {
       "name": "Shell",
-      "bytes": 1575179,
+      "bytes": 1577102,
       "color": "#89e051"
     },
     {
       "name": "JavaScript",
-      "bytes": 349524,
+      "bytes": 434285,
       "color": "#f1e05a"
     },
     {
       "name": "Kotlin",
-      "bytes": 272452,
+      "bytes": 383603,
       "color": "#A97BFF"
     },
     {
       "name": "PowerShell",
-      "bytes": 161106,
+      "bytes": 167382,
       "color": "#012456"
     },
     {
@@ -120,14 +120,14 @@
       "color": "#f7523f"
     },
     {
+      "name": "PLpgSQL",
+      "bytes": 36798,
+      "color": "#336790"
+    },
+    {
       "name": "Go Template",
       "bytes": 35512,
       "color": "#00ADD8"
-    },
-    {
-      "name": "PLpgSQL",
-      "bytes": 33380,
-      "color": "#336790"
     },
     {
       "name": "Objective-C",
@@ -136,7 +136,7 @@
     },
     {
       "name": "Dockerfile",
-      "bytes": 32002,
+      "bytes": 32506,
       "color": "#384d54"
     },
     {
@@ -165,11 +165,11 @@
       "color": "#555555"
     }
   ],
-  "calendar_contributions": 17996,
-  "public_commits": 6508,
-  "active_days": 107,
+  "calendar_contributions": 18744,
+  "public_commits": 6664,
+  "active_days": 108,
   "streaks": {
-    "current": 16,
+    "current": 17,
     "longest": 32
   }
 }
