@@ -1,10 +1,10 @@
 {
   "owner": "cristiangirlea",
-  "checked_at": "2026-12-23 10:29 UTC",
-  "period_start": "2025-12-24",
-  "period_end": "2026-12-23",
+  "checked_at": "2026-12-24 10:42 UTC",
+  "period_start": "2025-12-25",
+  "period_end": "2026-12-24",
   "repository_scope": "Public, owned, non-fork, non-archived repositories",
-  "repositories": 45,
+  "repositories": 50,
   "stars": 15,
   "repository_names": [
     "cristiangirlea/GitReportGenerator",
@@ -19,10 +19,14 @@
     "cristiangirlea/adanext-map",
     "cristiangirlea/adanext-os",
     "cristiangirlea/adanext-platform",
+    "cristiangirlea/benchpack",
+    "cristiangirlea/ci-queue-ledger",
     "cristiangirlea/classify-sessions",
     "cristiangirlea/claude-sdlc-kit",
+    "cristiangirlea/config-contract-docs",
     "cristiangirlea/cra-release-desk",
     "cristiangirlea/cristiangirlea",
+    "cristiangirlea/data-contract-diff",
     "cristiangirlea/datagen",
     "cristiangirlea/dodgeball",
     "cristiangirlea/feedback-analyser",
@@ -49,6 +53,7 @@
     "cristiangirlea/task-management-docker",
     "cristiangirlea/task-management-express-backend",
     "cristiangirlea/task-management-next-react",
+    "cristiangirlea/test-history-ledger",
     "cristiangirlea/tidedesk",
     "cristiangirlea/tidedesk-keyboard-share",
     "cristiangirlea/words-split"
@@ -56,12 +61,12 @@
   "languages": [
     {
       "name": "Go",
-      "bytes": 18386118,
+      "bytes": 19065836,
       "color": "#00ADD8"
     },
     {
       "name": "Python",
-      "bytes": 4650721,
+      "bytes": 4713830,
       "color": "#3572A5"
     },
     {
@@ -76,7 +81,7 @@
     },
     {
       "name": "TypeScript",
-      "bytes": 2299391,
+      "bytes": 2311375,
       "color": "#3178c6"
     },
     {
@@ -86,12 +91,12 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 434285,
+      "bytes": 448073,
       "color": "#f1e05a"
     },
     {
       "name": "Kotlin",
-      "bytes": 383603,
+      "bytes": 412683,
       "color": "#A97BFF"
     },
     {
@@ -165,11 +170,11 @@
       "color": "#555555"
     }
   ],
-  "calendar_contributions": 18744,
-  "public_commits": 6664,
-  "active_days": 108,
+  "calendar_contributions": 18977,
+  "public_commits": 6700,
+  "active_days": 107,
   "streaks": {
-    "current": 17,
+    "current": 18,
     "longest": 32
   }
 }
