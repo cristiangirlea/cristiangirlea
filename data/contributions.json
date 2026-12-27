@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26 10:20 UTC",
+  "checked_at": "2026-12-27 10:31 UTC",
   "owner": "cristiangirlea",
   "repositories": [
     {
@@ -8,7 +8,7 @@
       "open": 21,
       "closed": 2,
       "draft": 0,
-      "stars": 138575,
+      "stars": 138639,
       "gerrit": [
         {
           "pr": "https://github.com/golang/go/pull/81545",
@@ -238,7 +238,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 35434,
+      "stars": 35433,
       "gerrit": [],
       "merged_prs": []
     },
@@ -248,7 +248,7 @@
       "open": 2,
       "closed": 5,
       "draft": 0,
-      "stars": 24384,
+      "stars": 24387,
       "gerrit": [],
       "merged_prs": []
     },
@@ -273,7 +273,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 11497,
+      "stars": 11500,
       "gerrit": [],
       "merged_prs": [
         {
@@ -389,7 +389,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 963,
+      "stars": 964,
       "gerrit": [],
       "merged_prs": []
     },
@@ -586,7 +586,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 33,
+      "stars": 34,
       "gerrit": [],
       "merged_prs": [
         {
@@ -674,6 +674,16 @@
       "closed": 0,
       "draft": 0,
       "stars": 17,
+      "gerrit": [],
+      "merged_prs": []
+    },
+    {
+      "name": "Lazarus-coder/yi-go",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "draft": 0,
+      "stars": 0,
       "gerrit": [],
       "merged_prs": []
     }
