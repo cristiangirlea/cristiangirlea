@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28 11:54 UTC",
+  "checked_at": "2026-12-29 11:21 UTC",
   "owner": "cristiangirlea",
   "repositories": [
     {
@@ -8,7 +8,7 @@
       "open": 21,
       "closed": 2,
       "draft": 0,
-      "stars": 138689,
+      "stars": 138722,
       "gerrit": [
         {
           "pr": "https://github.com/golang/go/pull/81545",
@@ -238,7 +238,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 35433,
+      "stars": 35432,
       "gerrit": [],
       "merged_prs": []
     },
@@ -248,7 +248,7 @@
       "open": 2,
       "closed": 5,
       "draft": 0,
-      "stars": 24398,
+      "stars": 24401,
       "gerrit": [],
       "merged_prs": []
     },
@@ -258,7 +258,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 16222,
+      "stars": 16226,
       "gerrit": [],
       "merged_prs": [
         {
@@ -273,7 +273,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 11504,
+      "stars": 11512,
       "gerrit": [],
       "merged_prs": [
         {
@@ -303,7 +303,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 4716,
+      "stars": 4717,
       "gerrit": [],
       "merged_prs": []
     },
