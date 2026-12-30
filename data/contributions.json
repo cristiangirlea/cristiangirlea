@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29 11:21 UTC",
+  "checked_at": "2026-12-30 10:57 UTC",
   "owner": "cristiangirlea",
   "repositories": [
     {
@@ -8,7 +8,7 @@
       "open": 21,
       "closed": 2,
       "draft": 0,
-      "stars": 138722,
+      "stars": 138723,
       "gerrit": [
         {
           "pr": "https://github.com/golang/go/pull/81545",
@@ -238,17 +238,17 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 35432,
+      "stars": 35434,
       "gerrit": [],
       "merged_prs": []
     },
     {
       "name": "PrefectHQ/prefect",
       "merged": 0,
-      "open": 2,
-      "closed": 5,
+      "open": 1,
+      "closed": 6,
       "draft": 0,
-      "stars": 24401,
+      "stars": 24405,
       "gerrit": [],
       "merged_prs": []
     },
@@ -258,7 +258,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 16226,
+      "stars": 16228,
       "gerrit": [],
       "merged_prs": [
         {
@@ -273,7 +273,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 11512,
+      "stars": 11521,
       "gerrit": [],
       "merged_prs": [
         {
@@ -288,7 +288,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 5169,
+      "stars": 5170,
       "gerrit": [],
       "merged_prs": [
         {
@@ -303,7 +303,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 4717,
+      "stars": 4718,
       "gerrit": [],
       "merged_prs": []
     },
@@ -534,7 +534,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 218,
+      "stars": 219,
       "gerrit": [],
       "merged_prs": [
         {
