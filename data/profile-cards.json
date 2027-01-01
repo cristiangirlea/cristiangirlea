@@ -1,8 +1,8 @@
 {
   "owner": "cristiangirlea",
-  "checked_at": "2026-12-31 11:17 UTC",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
+  "checked_at": "2027-01-01 11:28 UTC",
+  "period_start": "2026-01-02",
+  "period_end": "2027-01-01",
   "repository_scope": "Public, owned, non-fork, non-archived repositories",
   "repositories": 50,
   "stars": 16,
@@ -61,13 +61,18 @@
   "languages": [
     {
       "name": "Go",
-      "bytes": 20111162,
+      "bytes": 20306410,
       "color": "#00ADD8"
     },
     {
       "name": "Python",
-      "bytes": 5094802,
+      "bytes": 5330641,
       "color": "#3572A5"
+    },
+    {
+      "name": "PHP",
+      "bytes": 3791244,
+      "color": "#4F5D95"
     },
     {
       "name": "Rust",
@@ -75,23 +80,18 @@
       "color": "#dea584"
     },
     {
-      "name": "PHP",
-      "bytes": 3438254,
-      "color": "#4F5D95"
-    },
-    {
       "name": "TypeScript",
-      "bytes": 2465040,
+      "bytes": 2584165,
       "color": "#3178c6"
     },
     {
       "name": "Shell",
-      "bytes": 1610877,
+      "bytes": 1630768,
       "color": "#89e051"
     },
     {
       "name": "JavaScript",
-      "bytes": 531714,
+      "bytes": 590448,
       "color": "#f1e05a"
     },
     {
@@ -116,7 +116,7 @@
     },
     {
       "name": "PLpgSQL",
-      "bytes": 52492,
+      "bytes": 57616,
       "color": "#336790"
     },
     {
@@ -136,7 +136,7 @@
     },
     {
       "name": "Dockerfile",
-      "bytes": 34710,
+      "bytes": 34885,
       "color": "#384d54"
     },
     {
@@ -170,11 +170,11 @@
       "color": "#555555"
     }
   ],
-  "calendar_contributions": 19856,
-  "public_commits": 6970,
-  "active_days": 113,
+  "calendar_contributions": 20023,
+  "public_commits": 7055,
+  "active_days": 114,
   "streaks": {
-    "current": 2,
+    "current": 3,
     "longest": 32
   }
 }
