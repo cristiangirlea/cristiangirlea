@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01 11:28 UTC",
+  "checked_at": "2027-01-02 10:37 UTC",
   "owner": "cristiangirlea",
   "repositories": [
     {
@@ -8,7 +8,7 @@
       "open": 21,
       "closed": 2,
       "draft": 0,
-      "stars": 138809,
+      "stars": 138837,
       "gerrit": [
         {
           "pr": "https://github.com/golang/go/pull/81545",
@@ -238,17 +238,17 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 35436,
+      "stars": 35435,
       "gerrit": [],
       "merged_prs": []
     },
     {
       "name": "PrefectHQ/prefect",
       "merged": 0,
-      "open": 1,
-      "closed": 6,
+      "open": 0,
+      "closed": 7,
       "draft": 0,
-      "stars": 24415,
+      "stars": 24416,
       "gerrit": [],
       "merged_prs": []
     },
@@ -258,7 +258,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 16233,
+      "stars": 16234,
       "gerrit": [],
       "merged_prs": [
         {
@@ -273,7 +273,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 11541,
+      "stars": 11551,
       "gerrit": [],
       "merged_prs": [
         {
@@ -343,7 +343,7 @@
       "open": 0,
       "closed": 1,
       "draft": 0,
-      "stars": 3366,
+      "stars": 3367,
       "gerrit": [
         {
           "pr": "https://github.com/golang/crypto/pull/379",
@@ -360,7 +360,7 @@
       "open": 2,
       "closed": 1,
       "draft": 0,
-      "stars": 3046,
+      "stars": 3047,
       "gerrit": [
         {
           "pr": "https://github.com/golang/net/pull/269",
@@ -399,7 +399,7 @@
       "open": 4,
       "closed": 0,
       "draft": 0,
-      "stars": 816,
+      "stars": 817,
       "gerrit": [
         {
           "pr": "https://github.com/golang/text/pull/72",
@@ -586,7 +586,7 @@
       "open": 0,
       "closed": 0,
       "draft": 0,
-      "stars": 34,
+      "stars": 36,
       "gerrit": [],
       "merged_prs": [
         {
